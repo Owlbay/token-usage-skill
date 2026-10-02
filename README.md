@@ -6,24 +6,25 @@
 
 ```text
 versions/
-└── 1.4.0/        # 一个完整的 Skill 目录（SKILL.md、scripts/、references/、tests/ ...）
+├── 1.4.0/        # 原始发布包
+└── 1.5.0/        # 当前版本：扫描性能修复 + Codex 并行解析
 ```
 
-每个版本独立成目录，内容与发布包一致，不跨版本手改；`RELEASE.json` 记录该版本各文件的 SHA-256。
+每个版本独立成目录，发布后不再修改，新改动开新版本目录；各版本差异见目录内 `CHANGELOG.md`。`RELEASE.json` 记录该版本各文件的 SHA-256。
 
 ## 使用
 
 需要 Node ≥ 22.18，无需安装依赖。
 
 ```bash
-cd versions/1.4.0
+cd versions/1.5.0
 node scripts/token-usage.ts --open
 ```
 
 安装为用户级 Skill：
 
 ```bash
-cp -R versions/1.4.0 ~/.claude/skills/token-usage
+cp -R versions/1.5.0 ~/.claude/skills/token-usage
 ```
 
 ## 新增版本

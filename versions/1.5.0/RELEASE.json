@@ -1,0 +1,36 @@
+{
+  "version": "1.5.0",
+  "createdAt": "2026-10-02T23:23:46.783337+08:00",
+  "tests": 34,
+  "sha256": {
+    "CHANGELOG.md": "cf8839603986f5ff9fc0934a550e8d9f8f9f3c48c5c476a765e7a361e27e40c7",
+    "SKILL.md": "2c2a86f46475fcfcff5ad11d667fe655c607f4a766e66edb0fe043d2dbc13a34",
+    "VERSION.txt": "acb57a7135b2d7d6e665f67f056e21353023b93835f54def1ae523bf76f1bfb3",
+    "examples/themes/cyberpunk.json": "eb4f64911bfef83c8694386d1a1a764253cd5334741063010629f6d0724679d0",
+    "examples/themes/ink.json": "dc25485f505d5e3674deaaf2762b9f803c30a98bcff20585390991b12816146a",
+    "examples/themes/sakura.json": "8bf873f32704e2b5a2fbac481a2a7fceb5c99662f3b24276bc115879b6ca3508",
+    "examples/themes/weekly-template.json": "96ddce04296b536f89b868582f23b99ab7a5223505788096ed354dce0abccb03",
+    "references/badges.md": "b2890b04be340dbddd6f5519ff24f32f1ded0e65cfc831eb1a6d79bb6559a912",
+    "references/data-sources.md": "c5f66da650c9a036b540eb75917e5ad111afde80fb31b6c8daa84a0a1fe07dcd",
+    "references/diagnostics.md": "c54ceebf84b5b76eec34c67ec7b57db554a3ece4b93940462521e0bd3bfb4f7d",
+    "references/scoring.md": "a2984817cccda4bbc1b43381c1957019d3e1efdc02d51dcd01f42394bd40f174",
+    "references/themes.md": "e1050c39b5d83f76500168c5cd895737241dcf3106ee0cf51e1ddce680799f73",
+    "scripts/lib/diagnostics.mjs": "8c00bfa25f93632d959158a247e230fcd00e98afe271e30fd1f1510f60517244",
+    "scripts/lib/report.mjs": "c7aa44cb7a509f5be52bd47ac12ede96eb12e323d2156b9d5ec22df0612fe929",
+    "scripts/lib/runtime.mjs": "26b1c8e16b365cb5ee74133c3a7d75f56d9c147d96533af7b6ae662f7b661605",
+    "scripts/lib/sources.mjs": "588d262aea2619dfdb66a7229acd42ef8bff3628fb934ee3c8cd46dc22cf87a3",
+    "scripts/token-usage.ts": "aafcb438d19767250b8b96b8820113662e0d70272238e078b5d9cdf8beefded2",
+    "tests/diagnostics-ui.mjs": "ae4824cdb99154e0d7d38024c02de106e26e7958f8fbed5c650f04802098cb19",
+    "tests/diagnostics.mjs": "0724a389dccb66548062d6c810970d092666a76461e5ef8e523438c6a586aa90",
+    "tests/parallel.mjs": "12e272b5b31ec10211bad66b69101f413906bcd7543203f2a70ccd5ecaf13871",
+    "tests/regression.mjs": "fdfa6fc0f42eaa1774f0b15d3f0a4ee8ffdae57501850e044a31f77dabb01325",
+    "tests/sources.mjs": "2ab12b47e7051ad86c9eff5a75d96bd30b3c31d7dda83fbec429287f4603479b"
+  },
+  "updatedAt": "2026-10-02T23:23:46.783337+08:00",
+  "packagingChecks": [
+    "no_extensionless_files",
+    "explicit_applicability_in_description",
+    "archive_crc_and_sha256",
+    "cli_version_1.5.0"
+  ]
+}
