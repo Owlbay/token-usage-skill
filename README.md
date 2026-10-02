@@ -8,7 +8,8 @@
 versions/
 ├── 1.4.0/        # 原始发布包
 ├── 1.5.0/        # 扫描性能修复 + Codex 并行解析
-└── 1.6.0/        # 当前版本：锐评（roast）模式
+├── 1.6.0/        # 锐评（roast）模式
+└── 1.6.1/        # 当前版本：锐评调优（毒舌技法、放宽长度、修正禁词误伤）
 docs/
 └── roast-design.md  # 锐评模式的调研与设计方案
 ```
@@ -20,14 +21,14 @@ docs/
 需要 Node ≥ 22.18，无需安装依赖。
 
 ```bash
-cd versions/1.6.0
+cd versions/1.6.1
 node scripts/token-usage.ts --open
 ```
 
 安装为用户级 Skill：
 
 ```bash
-cp -R versions/1.6.0 ~/.claude/skills/token-usage
+cp -R versions/1.6.1 ~/.claude/skills/token-usage
 ```
 
 锐评模式（1.6.0 起）：对 Agent 说“锐评一下我的 AI 用量”，它会先写中性点评，再按 `references/roast.md` 追加只针对使用习惯、每句带数据证据的锐评，并用 `--check-report` 对账。看板评分页可切换“中性 / 锐评”语气；`--tone roast` 指定默认语气；匿名分享不含锐评。设计与取舍见 [docs/roast-design.md](docs/roast-design.md)。

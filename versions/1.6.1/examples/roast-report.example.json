@@ -1,0 +1,126 @@
+{
+  "kind": "token-usage-report",
+  "version": 3,
+  "generatedAt": "2026-10-02T22:00:00+08:00",
+  "generatedBy": "Agent",
+  "factsHash": "从 facts.json 原样复制",
+  "factsGeneratedAt": "从 facts.json 原样复制",
+  "scope": "最近 30 天 · 全部工具（示例）",
+  "score": 81,
+  "grade": "A",
+  "title": "高投入的夜间型 AI 协作者",
+  "summary": "近 30 天投入集中、缓存利用充分；深夜与周末占比偏高，部分常用命令仍在多个会话里重复失败，建议把已验证命令写进项目说明。",
+  "tone": "roast",
+  "roast": {
+    "tier": "能打但漏电",
+    "headline": "近 30 天有 21 个夜晚在 0–5 点新开会话，看板都比你先下班。",
+    "headlineEvidence": [
+      {
+        "path": "roastSignals.nightSessions30d.value",
+        "value": 21
+      }
+    ],
+    "tags": [
+      "夜猫子",
+      "周末战士",
+      "一井到底",
+      "马拉松"
+    ],
+    "roasts": [
+      {
+        "text": "0–5 点烧掉 33.1% 的 Token，月亮下班前还得先跟你打个招呼。",
+        "evidence": [
+          {
+            "path": "roastSignals.nightShare.value",
+            "value": "33.1%"
+          }
+        ],
+        "category": "作息",
+        "advice": "深夜冒出的需求先记进 todo，第二天精神好时再派给 Agent。"
+      },
+      {
+        "text": "周末扛下 58.1% 的用量，休息日加班最勤快的是你和 Agent。",
+        "evidence": [
+          {
+            "path": "roastSignals.weekendShare.value",
+            "value": 0.581
+          }
+        ],
+        "category": "作息",
+        "advice": "给周末留一块不开新任务的时间，长期节奏更稳。"
+      },
+      {
+        "text": "单个项目吃掉 80.1% 的 Token，这口井挖得比谁都深。",
+        "evidence": [
+          {
+            "path": "roastSignals.singleProjectShare.value",
+            "value": "80.1%"
+          }
+        ],
+        "category": "专注",
+        "advice": "主项目稳定后，把通用经验沉淀成 Skill，别的项目也能复用。"
+      },
+      {
+        "text": "10 条命令在 5 个以上会话里反复失败，每个新会话都重新踩一遍同一个坑。",
+        "evidence": [
+          {
+            "path": "roastSignals.repeatFailAcrossSessions.value",
+            "value": 10
+          }
+        ],
+        "category": "重试",
+        "advice": "把验证过的构建与测试命令写进 AGENTS.md，新会话直接用对。"
+      },
+      {
+        "text": "某个 MCP 服务 943 次已知结果里失败 107 次，插头接触不太好。",
+        "evidence": [
+          {
+            "path": "roastSignals.mcpFailTop.known",
+            "value": 943
+          },
+          {
+            "path": "roastSignals.mcpFailTop.errors",
+            "value": 107
+          }
+        ],
+        "category": "生态",
+        "advice": "按报错证据区的提示词排查一次配置或权限，失败率下来后再放心依赖。"
+      },
+      {
+        "text": "39 个会话连续开了 3 小时以上，最长一场 1374 分钟，马拉松都没这么长。",
+        "evidence": [
+          {
+            "path": "roastSignals.marathonCount.value",
+            "value": 39
+          },
+          {
+            "path": "roastSignals.longestSessionMinutes.value",
+            "value": 1374
+          }
+        ],
+        "category": "专注",
+        "advice": "长任务按里程碑拆成新会话，上下文更干净，也更容易回顾。"
+      }
+    ],
+    "praise": [
+      {
+        "text": "Claude Code 缓存命中 98.7%，省钱这件事倒是一点不含糊。",
+        "evidence": [
+          {
+            "path": "roastSignals.cacheHitByTool.value[tool=Claude Code].cacheHit",
+            "value": 0.987
+          },
+          {
+            "path": "tools[0].cacheHit",
+            "value": 0.987
+          }
+        ]
+      }
+    ],
+    "closing": "吐槽归吐槽，这份投入是真的。早点睡，明天的 Agent 也需要一个清醒的指挥官。",
+    "safety": {
+      "noPersonalAttack": true,
+      "dataOnly": true
+    }
+  }
+}

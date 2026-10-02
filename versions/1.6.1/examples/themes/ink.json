@@ -1,0 +1,10 @@
+{
+  "kind": "card-theme", "id": "ink", "name": "水墨", "extends": "paper", "font": "serif", "titleFont": "serif",
+  "kicker": "笔耕不辍 · AI 编码手记",
+  "colors": { "text": "#1f1f1f", "muted": "#4b4b4b", "dim": "#8c8c8c", "accent": "#9f1d1d",
+              "panel": "rgba(255,255,255,0.55)", "stroke": "#d8d2c4", "track": "#e6e0d2", "empty": "#e9e3d6" },
+  "heat": ["#cfcac0", "#8f8a82", "#4d4a46", "#141414"], "heatMode": "steps",
+  "palette": ["#141414", "#9f1d1d", "#5b6b73", "#8c7a5b", "#3f5a4a", "#6b4a6b"],
+  "background": { "type": "radial", "colors": ["#f7f3ea", "#ece5d6"], "glows": [{ "x": 0.08, "y": 0.92, "r": 600, "color": "rgba(20,20,20,0.08)" }],
+                  "pattern": "grain", "patternColor": "rgba(60,50,30,0.05)" }
+}
