@@ -1,0 +1,6 @@
+{
+  "kind": "card-template", "name": "极简周报", "subtitle": "本周 AI 编码小结", "showCost": false,
+  "theme": { "kind": "card-theme", "id": "weekly-minimal", "name": "极简周报", "extends": "github-light", "kicker": "WEEKLY · AI CODING" },
+  "sections": { "hero": true, "score": true, "badges": true, "stats": true, "heat": true, "tools": false,
+                "models": true, "projects": false, "mcp": false, "skills": false, "cmds": true }
+}

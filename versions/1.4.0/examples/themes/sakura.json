@@ -1,0 +1,17 @@
+[
+  {
+    "kind": "page-theme", "id": "sakura-page", "name": "樱花", "scheme": "light",
+    "vars": { "bg": "#fff5f8", "card": "#ffffff", "line": "#f6d3df", "text": "#3b1424", "muted": "#7d4a5e", "accent": "#e0467c" },
+    "heat": ["#fde2ea", "#f9a8c4", "#ec5f93", "#be185d"], "heatMode": "steps", "radius": 22
+  },
+  {
+    "kind": "card-theme", "id": "sakura", "name": "樱花", "extends": "paper", "titleFont": "serif",
+    "colors": { "text": "#4a1d2e", "muted": "#8a4b62", "dim": "#c08aa0", "accent": "#e0467c",
+                "panel": "rgba(255,255,255,0.72)", "stroke": "#f6c9d8", "track": "#fbe3ec", "empty": "#fbe3ec" },
+    "heat": ["#fde2ea", "#f9a8c4", "#ec5f93", "#be185d"], "heatMode": "steps",
+    "palette": ["#e0467c", "#f59e0b", "#8b5cf6", "#10b981", "#3b82f6", "#f43f5e"],
+    "background": { "type": "linear", "angle": 160, "colors": ["#fff1f5", "#ffe4ec", "#fdf2f8"],
+                    "glows": [{ "x": 0.9, "y": 0.05, "r": 520, "color": "rgba(236,72,153,0.18)" }],
+                    "pattern": "dots", "patternColor": "rgba(224,70,124,0.06)" }
+  }
+]
