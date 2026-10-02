@@ -1,0 +1,18 @@
+[
+  {
+    "kind": "page-theme", "id": "cyberpunk-page", "name": "赛博朋克", "scheme": "dark",
+    "vars": { "bg": "#0b0716", "card": "#140d26", "line": "#2d1f4d", "text": "#f5f3ff", "muted": "#c4b5fd", "accent": "#f0abfc" },
+    "heat": ["#3b0f4d", "#7e22ce", "#db2777", "#22d3ee"], "heatMode": "steps", "radius": 14
+  },
+  {
+    "kind": "card-theme", "id": "cyberpunk", "name": "赛博朋克", "extends": "neon", "font": "mono", "labelPrefix": "// ",
+    "kicker": "> NEURAL LINK ESTABLISHED",
+    "colors": { "text": "#f5f3ff", "muted": "#f0abfc", "dim": "#8b7fb8", "accent": "#22d3ee",
+                "panel": "rgba(34,211,238,0.06)", "stroke": "rgba(240,171,252,0.35)", "track": "rgba(255,255,255,0.08)", "empty": "rgba(255,255,255,0.06)" },
+    "heat": ["#3b0f4d", "#7e22ce", "#db2777", "#22d3ee"], "heatMode": "steps",
+    "palette": ["#22d3ee", "#f0abfc", "#facc15", "#a78bfa", "#34d399", "#fb7185"],
+    "background": { "type": "linear", "angle": 200, "colors": ["#0b0716", "#1e0b3a", "#07020f"],
+                    "glows": [{ "x": 0.95, "y": 0.02, "r": 640, "color": "rgba(240,171,252,0.28)" }, { "x": 0.05, "y": 0.75, "r": 560, "color": "rgba(34,211,238,0.22)" }],
+                    "pattern": "grid", "patternColor": "rgba(34,211,238,0.10)" }
+  }
+]

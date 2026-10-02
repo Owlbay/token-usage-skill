@@ -1,0 +1,39 @@
+{
+  "version": "1.6.0",
+  "createdAt": "2026-10-02T23:45:13.849023+08:00",
+  "tests": 45,
+  "sha256": {
+    "CHANGELOG.md": "6732ee570dd230fc06285af58cc29692c707919c5a23f85ae753b605cc8d3126",
+    "SKILL.md": "4fde1054f7dbe9b9320ad06a80f36c93c4307c305b355336a024d67be4371d0a",
+    "VERSION.txt": "cb1d9a30bc4ab8a397f39b7d786bb82aca0b816077eefc35d7c822017d75f6a5",
+    "examples/roast-report.example.json": "443f7e56638bce2b4d3da37c1dd7db55a3faba8ea31bd7571db5e75ed94ca9a8",
+    "examples/themes/cyberpunk.json": "eb4f64911bfef83c8694386d1a1a764253cd5334741063010629f6d0724679d0",
+    "examples/themes/ink.json": "dc25485f505d5e3674deaaf2762b9f803c30a98bcff20585390991b12816146a",
+    "examples/themes/sakura.json": "8bf873f32704e2b5a2fbac481a2a7fceb5c99662f3b24276bc115879b6ca3508",
+    "examples/themes/weekly-template.json": "96ddce04296b536f89b868582f23b99ab7a5223505788096ed354dce0abccb03",
+    "references/badges.md": "57a0b88eaaab7406b075cf02b0b8a91512f6c2da19737b52473814f01d0c5bcb",
+    "references/data-sources.md": "c5f66da650c9a036b540eb75917e5ad111afde80fb31b6c8daa84a0a1fe07dcd",
+    "references/diagnostics.md": "c54ceebf84b5b76eec34c67ec7b57db554a3ece4b93940462521e0bd3bfb4f7d",
+    "references/roast.md": "0c81849ca90bb9295a5a852ebc86e902d2e5de07ffbf7a4048932d7ecccfdea9",
+    "references/scoring.md": "613006a5ae2bb53f7433c3dfa0e8cdde6051000ce151ce3404d7184c97c26c43",
+    "references/themes.md": "26df665bb2d27627804bee151ef07577e408d241b10b833d55f9d9b42e5c1433",
+    "scripts/lib/diagnostics.mjs": "8c00bfa25f93632d959158a247e230fcd00e98afe271e30fd1f1510f60517244",
+    "scripts/lib/report.mjs": "b65bfc2abff2abb2fc5842cc545313f88e8217901da35fcf15968f3301fa58e7",
+    "scripts/lib/runtime.mjs": "bad273e2d1c813491593eaf5dc4149db8cd77320cd8c0d9bbd583b8b3b5871db",
+    "scripts/lib/sources.mjs": "588d262aea2619dfdb66a7229acd42ef8bff3628fb934ee3c8cd46dc22cf87a3",
+    "scripts/token-usage.ts": "50f473b0b92dd468b03084fee5f312b6371eb165feb5e38f7b959b2eef52ea1f",
+    "tests/diagnostics-ui.mjs": "ae4824cdb99154e0d7d38024c02de106e26e7958f8fbed5c650f04802098cb19",
+    "tests/diagnostics.mjs": "0724a389dccb66548062d6c810970d092666a76461e5ef8e523438c6a586aa90",
+    "tests/parallel.mjs": "12e272b5b31ec10211bad66b69101f413906bcd7543203f2a70ccd5ecaf13871",
+    "tests/regression.mjs": "fdfa6fc0f42eaa1774f0b15d3f0a4ee8ffdae57501850e044a31f77dabb01325",
+    "tests/roast.mjs": "096109756d72a79de683d955c6763ef282574d3a45c30a4b6a936d186e9a3b11",
+    "tests/sources.mjs": "2ab12b47e7051ad86c9eff5a75d96bd30b3c31d7dda83fbec429287f4603479b"
+  },
+  "updatedAt": "2026-10-02T23:45:13.849023+08:00",
+  "packagingChecks": [
+    "no_extensionless_files",
+    "explicit_applicability_in_description",
+    "archive_crc_and_sha256",
+    "cli_version_1.6.0"
+  ]
+}
